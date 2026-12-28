@@ -1,9 +1,9 @@
-{{ if .Site.Data.homepage.newsletter.enable }}
+{{ if hugo.Data.homepage.newsletter.enable }}
 <section class="section section--cta">
 <div class="container">
   <div class="row">
     <div class="col-12 text-center">
-      <h2>{{ .Site.Data.homepage.newsletter.title }}</h2>
+      <h2>{{ hugo.Data.homepage.newsletter.title }}</h2>
       <div class="rad-subscription-group">
         <form id="rad-subscription" action="">
           <input
@@ -19,15 +19,15 @@
           </button>
         </form>
         <div id="rad-subscription-success" class="d-none">
-          <p class="lead">{{ .Site.Data.homepage.newsletter.success_message }}</p>
+          <p class="lead">{{ hugo.Data.homepage.newsletter.success_message }}</p>
         </div>
         <div id="rad-subscription-fail" class="d-none">
-          <p>{{ .Site.Data.homepage.newsletter.error_message }}</p>
+          <p>{{ hugo.Data.homepage.newsletter.error_message }}</p>
         </div>
         <script src='{{ "js/subscription.js" | absURL }}'></script>
       </div>
       <small id="emailHelp" class="form-text text-muted"
-        >{{ .Site.Data.homepage.newsletter.note }}</small
+        >{{ hugo.Data.homepage.newsletter.note }}</small
       >
     </div>
   </div>

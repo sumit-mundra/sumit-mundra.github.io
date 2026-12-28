@@ -7,8 +7,8 @@
 <link rel="preconnect" href="https://www.googletagmanager.com">
 {{ end }}
 <!-- endinject -->
-<title>{{ .Site.Data.homepage.head.title }}</title>
-<meta name="description" content="{{ .Site.Data.homepage.head.description }}">
+<title>{{ hugo.Data.homepage.head.title }}</title>
+<meta name="description" content="{{ hugo.Data.homepage.head.description }}">
 
 {{ $critical := resources.Get "css/critical.css" | resources.Minify }}
 <style data-generator="critical-css">
@@ -30,7 +30,7 @@
 <!-- Purge CSS -->
 {{ $css := $cssBundle | css.PostCSS }} 
 {{ if hugo.IsProduction }} 
-    {{ $css = $css | minify | fingerprint | resources.PostProcess }} 
+    {{ $css = $css | minify | fingerprint }} 
 {{ end }}
 
 <link
