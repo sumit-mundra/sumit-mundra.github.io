@@ -1,5 +1,5 @@
 baseURL = "https://sumit-mundra.github.io"
-languageCode = "en-us"
+locale = "en-us"
 enableRobotsTXT = true
 enableGitInfo = true
 
