@@ -2,11 +2,11 @@
 {{/* If some content is missing/not displayed, check the images for the client/work */}}
 
 
-{{ if .Site.Data.homepage.client_and_work.enable }}
+{{ if hugo.Data.homepage.client_and_work.enable }}
 <section id="portfolio" class="section section--border-bottom">
   <div class="container client-works-container">
     <h2 class="rad-animation-group rad-fade-down">
-      {{ .Site.Data.homepage.client_and_work.title }}
+      {{ hugo.Data.homepage.client_and_work.title }}
     </h2>
     <div class="row row--padded rad-animation-group rad-fade-down">
       <div class="col-12">
@@ -35,7 +35,7 @@
                     srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
                     data-src="{{ $img.RelPermalink }}"
                     data-srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
-                    alt="{{ .Params.title }}"
+                    alt="{{ .Title }}"
                   />
                 </picture>
               {{ end }}
@@ -58,7 +58,7 @@
     >
       {{ if $is_even }}
       <div class="col-12 col-md-5 mt-4 mt-md-0 my-md-auto even">
-        <h3>{{ .Params.title }}</h3>
+        <h3>{{ .Title }}</h3>
         <p class="lead">
           {{ .Page.Content }}
         </p>
@@ -83,7 +83,7 @@
             srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
             data-src="{{ $img.RelPermalink }}"
             data-srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
-            alt="{{ .Params.title }}"
+            alt="{{ .Title }}"
           />
         </picture>
         {{ end }}
@@ -107,14 +107,14 @@
             srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
             data-src="{{ $img.RelPermalink }}"
             data-srcset="{{ $img.RelPermalink }} 1x, {{ $img2x.RelPermalink }} 2x"
-            alt="{{ .Params.title }}"
+            alt="{{ .Title }}"
           />
         </picture>
         {{ end }}
         {{ end }}
       </div>
       <div class="col-12 col-md-5 mt-4 mt-md-0 my-md-auto">
-        <h3>{{ .Params.title }}</h3>
+        <h3>{{ .Title }}</h3>
         <p class="lead">
           {{ .Page.Content }}
         </p>
